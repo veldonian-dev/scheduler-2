@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Scheduler",
+    "slug": "scheduler",
+    "scheme": "scheduler",
+    "plugins": ["expo-router", "expo-secure-store"]
+  }
+}
