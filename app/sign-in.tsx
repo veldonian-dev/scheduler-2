@@ -8,7 +8,7 @@ export default function SignIn() {
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
 
-  async submit(signUp = false) {
+  const submit = async (signUp = false) => {
     setLoading(true);
     const { error } = signUp
       ? await supabase.auth.signUp({ email, password })
@@ -17,7 +17,7 @@ export default function SignIn() {
     if (error) Alert.alert('Authentication error', error.message);
     else if (signUp) Alert.alert('Check your email', 'Confirm your account, then sign in.');
     else router.replace('/calendar');
-  }
+  };
 
   return (
     <View style={{ flex: 1, justifyContent: 'center', gap: 12, padding: 24 }}>
